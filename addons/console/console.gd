@@ -905,6 +905,7 @@ func _on_line_edit_text_changed(new_text : String) -> void:
 
 
 func quit() -> void:
+	get_tree().root.propagate_notification(NOTIFICATION_WM_CLOSE_REQUEST)
 	get_tree().quit()
 
 
